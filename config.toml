@@ -1,0 +1,21 @@
+[seed_population]
+size = 800
+
+[constrains]
+p_mutation = 0.55
+insertion = 0.30
+deletion = 0.15
+substitution = 0.65
+gamma =  0.8
+target_len = 8
+min_len = 3
+
+
+[evolution_run]
+seed = 42
+generations = 50
+parent_selection = "deterministic_nsga2_selection"
+output_path = "ga_pedigree_history.json"
+
+[sequence_encoder]
+name = "facebook/esm2_t33_650M_UR50D"

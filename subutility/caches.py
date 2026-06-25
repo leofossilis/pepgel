@@ -1,0 +1,3 @@
+# cache
+CROSSOVER_CACHE = {}
+MUTATION_CACHE = {}
